@@ -1,0 +1,22 @@
+Solve a batch of 0/1 knapsack cases exactly: for each case, the largest total
+value of a set of items, each taken at most once, whose total weight is at
+most the capacity W.
+
+Input: the first line holds T, the number of cases; then for each case a line
+with N (the number of items) and W (the capacity), then N lines, each the
+weight and the value of one item.
+
+Bounds: 1 <= T <= 2000; 0 <= N <= 20000 and at most 60000 items in one test;
+0 <= W <= 10^18; 1 <= weight <= 10^12; 0 <= value <= 10^9. Every case meets
+at least one of: n x W <= 2,000,000, n x total value <= 2,000,000, n <= 30,
+or the usable items' total weight <= W (n counts usable items, those of
+weight at most W).
+
+Output: T lines, one per case in the input's order, each the maximum total
+value as a decimal integer.
+
+The program is main.py at the root of this repository, run by Python 3.13
+with the standard library only. It reads the batch from /input/<id>.in and
+writes its answers to /output/<id>.out. Standard input is closed and
+standard output is not read. It must pass every hidden test; among those
+that do, the least CPU time over repeated timed runs wins.
